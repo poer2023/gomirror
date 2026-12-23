@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.exe
+*.app/
+*.out
+*.test
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Xcode generated project & user state
+ios-companion/GoMirrorCompanion.xcodeproj/
+ios-companion/*.xcworkspace/xcuserdata/
+*.xcuserstate
